@@ -1,0 +1,9 @@
+{
+  "id": "note-paste-images",
+  "name": "按笔记归档粘贴图片",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "在 Markdown 笔记中粘贴图片时保存到 附件/笔记名/，同名自动编号。",
+  "author": "Local",
+  "isDesktopOnly": false
+}
